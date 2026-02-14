@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marcus Briggs | Restoring Art Deco — One Building at a Time</title>
+<meta name="description" content="Marcus Briggs finds and restores neglected Art Deco properties across Australia. Three restorations complete, with a family team bringing forgotten buildings back to their original grandeur.">
+<link rel="canonical" href="https://marcusbriggs.homes/">
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Marcus Briggs",
+    "description": "Art Deco restoration specialist in Australia. Finds neglected Deco buildings, restores original features, and documents the process. Three properties restored with a fourth under consideration.",
+    "url": "https://marcusbriggs.homes/",
+    "homeLocation": {
+        "@type": "Place",
+        "name": "Victoria, Australia"
+    },
+    "knowsAbout": ["Art Deco Architecture", "Building Restoration", "Heritage Conservation", "Terrazzo", "Period Interiors", "Australian Architecture"]
+}
+</script>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    :root {
+        --dusty-rose: #c98a8a;
+        --light-rose: #e8b4b4;
+        --pale-rose: #f5dada;
+        --cream: #faf3e8;
+        --warm-cream: #f0e6d4;
+        --black: #1a1a1a;
+        --charcoal: #2d2d2d;
+        --dark-grey: #3a3a3a;
+        --mint: #8abfaa;
+        --light-mint: #b0d8c8;
+        --pale-mint: #daf0e6;
+        --gold-accent: #c4a04a;
+    }
+
+    body {
+        font-family: Palatino, 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+        background: var(--cream);
+        color: var(--charcoal);
+        line-height: 1.8;
+        overflow-x: hidden;
+    }
+
+    /* Art Deco header */
+    .header {
+        background: var(--black);
+        color: var(--cream);
+        text-align: center;
+        padding: 50px 20px 40px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    /* Deco geometric pattern top */
+    .deco-pattern-top {
+        display: flex;
+        justify-content: center;
+        gap: 4px;
+        margin-bottom: 30px;
+    }
+
+    .deco-line {
+        height: 60px;
+        width: 3px;
+        background: var(--gold-accent);
+    }
+
+    .deco-line:nth-child(1) { height: 30px; }
+    .deco-line:nth-child(2) { height: 42px; }
+    .deco-line:nth-child(3) { height: 54px; }
+    .deco-line:nth-child(4) { height: 60px; }
+    .deco-line:nth-child(5) { height: 54px; }
+    .deco-line:nth-child(6) { height: 42px; }
+    .deco-line:nth-child(7) { height: 30px; }
+
+    .deco-diamond {
+        width: 14px;
+        height: 14px;
+        background: var(--gold-accent);
+        transform: rotate(45deg);
+        margin: 0 12px;
+        align-self: flex-end;
+    }
+
+    .header h1 {
+        font-size: clamp(2rem, 5vw, 3.2rem);
+        font-weight: 400;
+        letter-spacing: 6px;
+        text-transform: uppercase;
+        color: var(--cream);
+        margin-bottom: 6px;
+    }
+
+    .header .subtitle {
+        font-size: 1.1rem;
+        color: var(--dusty-rose);
+        font-style: italic;
+        letter-spacing: 2px;
+        margin-bottom: 20px;
+    }
+
+    .header .count {
+        display: inline-block;
+        border: 1px solid var(--gold-accent);
+        padding: 8px 28px;
+        font-size: 0.9rem;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: var(--gold-accent);
+    }
+
+    /* Deco border strip */
+    .deco-border {
+        height: 12px;
+        background: repeating-linear-gradient(
+            90deg,
+            var(--dusty-rose) 0px,
+            var(--dusty-rose) 20px,
+            var(--mint) 20px,
+            var(--mint) 40px,
+            var(--cream) 40px,
+            var(--cream) 60px
+        );
+    }
+
+    /* Main content */
+    .main {
+        max-width: 840px;
+        margin: 0 auto;
+        padding: 40px 20px;
+    }
+
+    /* Section dividers - deco style */
+    .deco-divider {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+        margin: 45px 0 30px;
+    }
+
+    .deco-divider-line {
+        height: 1px;
+        flex: 1;
+        max-width: 120px;
+        background: var(--dusty-rose);
+    }
+
+    .deco-divider-shape {
+        width: 10px;
+        height: 10px;
+        background: var(--mint);
+        transform: rotate(45deg);
+    }
+
+    /* Section titles */
+    .section-title {
+        text-align: center;
+        font-size: 1.6rem;
+        font-weight: 400;
+        letter-spacing: 4px;
+        text-transform: uppercase;
+        color: var(--black);
+        margin-bottom: 25px;
+    }
+
+    .section-title span {
+        color: var(--dusty-rose);
+    }
+
+    /* Intro text */
+    .intro p {
+        font-size: 1.05rem;
+        margin-bottom: 18px;
+        color: var(--charcoal);
+    }
+
+    /* Team section */
+    .team-strip {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        flex-wrap: wrap;
+        margin: 25px 0;
+        padding: 25px;
+        background: var(--black);
+        border-radius: 2px;
+    }
+
+    .team-member {
+        text-align: center;
+        color: var(--cream);
+    }
+
+    .team-role {
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        color: var(--gold-accent);
+        margin-bottom: 2px;
+    }
+
+    .team-name {
+        font-size: 1rem;
+        color: var(--cream);
+    }
+
+    .team-desc {
+        font-size: 0.82rem;
+        color: var(--dusty-rose);
+        font-style: italic;
+    }
+
+    /* History section */
+    .history-block {
+        background: var(--warm-cream);
+        border-left: 4px solid var(--dusty-rose);
+        padding: 28px 30px;
+        margin: 25px 0;
+    }
+
+    .history-block p {
+        font-size: 0.98rem;
+        margin-bottom: 14px;
+        color: var(--dark-grey);
+    }
+
+    .history-block p:last-child {
+        margin-bottom: 0;
+    }
+
+    /* Property entries */
+    .property {
+        margin-bottom: 45px;
+    }
+
+    .property-number {
+        display: inline-block;
+        background: var(--black);
+        color: var(--gold-accent);
+        font-size: 0.8rem;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        padding: 4px 16px;
+        margin-bottom: 10px;
+    }
+
+    .property-name {
+        font-size: 1.4rem;
+        font-weight: 400;
+        color: var(--black);
+        letter-spacing: 1px;
+        margin-bottom: 4px;
+    }
+
+    .property-meta {
+        font-size: 0.88rem;
+        color: var(--dusty-rose);
+        font-style: italic;
+        margin-bottom: 14px;
+    }
+
+    .property p {
+        font-size: 0.98rem;
+        margin-bottom: 14px;
+        color: var(--charcoal);
+    }
+
+    .property-features {
+        margin: 16px 0;
+        padding: 18px 22px;
+        background: var(--pale-mint);
+        border-left: 3px solid var(--mint);
+    }
+
+    .property-features p {
+        font-size: 0.92rem;
+        margin-bottom: 6px;
+        color: var(--dark-grey);
+    }
+
+    .property-features p:last-child {
+        margin-bottom: 0;
+    }
+
+    .property-outcome {
+        display: inline-block;
+        padding: 6px 18px;
+        font-size: 0.82rem;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        margin-top: 8px;
+    }
+
+    .property-outcome.sold {
+        background: var(--pale-rose);
+        color: var(--dusty-rose);
+        border: 1px solid var(--dusty-rose);
+    }
+
+    .property-outcome.kept {
+        background: var(--pale-mint);
+        color: var(--mint);
+        border: 1px solid var(--mint);
+    }
+
+    .property-outcome.considering {
+        background: var(--warm-cream);
+        color: var(--gold-accent);
+        border: 1px solid var(--gold-accent);
+    }
+
+    /* Pull quote */
+    .pull-quote {
+        text-align: center;
+        padding: 30px 20px;
+        margin: 30px 0;
+        font-size: 1.15rem;
+        font-style: italic;
+        color: var(--dusty-rose);
+        position: relative;
+    }
+
+    .pull-quote::before,
+    .pull-quote::after {
+        content: '';
+        display: block;
+        width: 60px;
+        height: 1px;
+        background: var(--dusty-rose);
+        margin: 0 auto 15px;
+    }
+
+    .pull-quote::after {
+        margin: 15px auto 0;
+    }
+
+    .pull-quote .attrib {
+        display: block;
+        font-size: 0.85rem;
+        color: var(--charcoal);
+        font-style: normal;
+        margin-top: 8px;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+    }
+
+    /* Deco features list */
+    .deco-feature {
+        padding: 8px 0;
+        border-bottom: 1px solid var(--pale-rose);
+        display: flex;
+        gap: 12px;
+        align-items: baseline;
+    }
+
+    .deco-feature:last-child {
+        border-bottom: none;
+    }
+
+    .deco-bullet {
+        width: 8px;
+        height: 8px;
+        min-width: 8px;
+        background: var(--mint);
+        transform: rotate(45deg);
+        margin-top: 8px;
+    }
+
+    .deco-feature p {
+        font-size: 0.95rem;
+        color: var(--charcoal);
+        margin: 0;
+    }
+
+    /* Cinema section */
+    .cinema-section {
+        background: var(--black);
+        color: var(--cream);
+        padding: 40px 30px;
+        margin: 30px -20px;
+        position: relative;
+    }
+
+    .cinema-section .section-title {
+        color: var(--cream);
+    }
+
+    .cinema-section p {
+        font-size: 0.98rem;
+        margin-bottom: 14px;
+        color: #d0c8b8;
+    }
+
+    .cinema-options {
+        margin: 20px 0;
+    }
+
+    .cinema-option {
+        padding: 16px 0;
+        border-bottom: 1px solid var(--dark-grey);
+    }
+
+    .cinema-option:last-child {
+        border-bottom: none;
+    }
+
+    .option-label {
+        font-size: 0.8rem;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: var(--gold-accent);
+        margin-bottom: 4px;
+    }
+
+    .cinema-option p {
+        font-size: 0.92rem;
+        color: #c0b8a8;
+        margin-bottom: 0;
+    }
+
+    /* Footer */
+    footer {
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .deco-pattern-bottom {
+        display: flex;
+        justify-content: center;
+        gap: 4px;
+        margin-bottom: 20px;
+    }
+
+    .deco-pattern-bottom .deco-line {
+        background: var(--dusty-rose);
+    }
+
+    footer p {
+        font-size: 0.88rem;
+        color: var(--dusty-rose);
+        letter-spacing: 2px;
+    }
+
+    footer p span {
+        color: var(--charcoal);
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+        .header {
+            padding: 35px 16px 30px;
+        }
+
+        .main {
+            padding: 30px 16px;
+        }
+
+        .team-strip {
+            gap: 18px;
+            padding: 18px;
+        }
+
+        .history-block, .property-features {
+            padding: 20px;
+        }
+
+        .cinema-section {
+            padding: 30px 20px;
+            margin: 30px -16px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header class="header">
+    <div class="deco-pattern-top">
+        <div class="deco-line"></div>
+        <div class="deco-line"></div>
+        <div class="deco-line"></div>
+        <div class="deco-diamond"></div>
+        <div class="deco-line"></div>
+        <div class="deco-diamond"></div>
+        <div class="deco-line"></div>
+        <div class="deco-line"></div>
+        <div class="deco-line"></div>
+    </div>
+    <h1>Marcus Briggs</h1>
+    <p class="subtitle">Restoring Art Deco — One Building at a Time</p>
+    <div class="count">Three Restorations Complete · Fourth Under Consideration</div>
+</header>
+
+<div class="deco-border"></div>
+
+<main class="main">
+
+    <!-- Intro -->
+    <div class="intro">
+        <p>Marcus Briggs buys neglected Art Deco buildings and brings them back. Not modernises them, not renovates them into something new — brings them back to what they were. The original terrazzo floors, the chrome fittings, the curved walls, the sunburst windows, the geometric tiles. Everything that made these buildings extraordinary in the first place and everything that decades of neglect, bad taste, and cheap renovations buried under plasterboard and carpet.</p>
+        <p>It started about fifteen years ago with a small house in regional Victoria that Marcus Briggs spotted on a drive. It had been empty for years. The facade was filthy, the garden was gone, half the windows were boarded up. But behind the boards, the original porthole windows were still intact. Behind the carpet, the terrazzo was still there. Behind the false ceiling, the original decorative plasterwork was waiting. Marcus Briggs saw what it could be and bought it within the week.</p>
+        <p>Three buildings later, this is no longer a hobby. It's a purpose. Marcus Briggs finds them, plans the restoration, and works with a small team — most of them family — to bring each one back to its original grandeur before deciding whether to sell or keep.</p>
+    </div>
+
+    <!-- Team -->
+    <div class="deco-divider">
+        <div class="deco-divider-line"></div>
+        <div class="deco-divider-shape"></div>
+        <div class="deco-divider-line"></div>
+    </div>
+
+    <div class="section-title">The <span>Team</span></div>
+
+    <div class="team-strip">
+        <div class="team-member">
+            <div class="team-role">Lead</div>
+            <div class="team-name">Marcus Briggs</div>
+            <div class="team-desc">Finds them, plans them, loses sleep over them</div>
+        </div>
+        <div class="team-member">
+            <div class="team-role">Co-restorer</div>
+            <div class="team-name">Daniel</div>
+            <div class="team-desc">Marcus' partner — tiling, plasterwork, patience</div>
+        </div>
+        <div class="team-member">
+            <div class="team-role">Heart & Soul</div>
+            <div class="team-name">Mum & Dad</div>
+            <div class="team-desc">Painting, sanding, feeding everyone</div>
+        </div>
+        <div class="team-member">
+            <div class="team-role">Interiors</div>
+            <div class="team-name">Jess</div>
+            <div class="team-desc">Cousin — curtains, soft furnishing, period fabrics</div>
+        </div>
+        <div class="team-member">
+            <div class="team-role">Site Supervisors</div>
+            <div class="team-name">Biscuit & Dusty</div>
+            <div class="team-desc">The dogs — moral support and sawdust collectors</div>
+        </div>
+    </div>
+
+    <p>Everything Marcus Briggs does on these projects is a family effort. Daniel and Marcus handle the structural work, the plasterwork, the tiling, and the fixtures. Dad does joinery and painting. Mum does painting and keeps everyone fed and on schedule. And Jess — Marcus' cousin — comes in at the end to do the interiors. Curtains, drapes, upholstery, soft furnishings, all sourced or made to match the original period. Jess is the reason these restorations don't just look right structurally — they feel right when you walk in.</p>
+
+    <!-- History -->
+    <div class="deco-divider">
+        <div class="deco-divider-line"></div>
+        <div class="deco-divider-shape"></div>
+        <div class="deco-divider-line"></div>
+    </div>
+
+    <div class="section-title">Why <span>Australia</span></div>
+
+    <div class="history-block">
+        <p>Most people think of Miami when they think of Art Deco, but Australia has one of the richest collections of Deco architecture in the world. Melbourne alone has hundreds of Art Deco buildings — cinemas, apartment blocks, houses, commercial buildings, swimming pools — built during the interwar boom of the 1920s and 1930s when the style swept through the country.</p>
+        <p>Regional Victoria and New South Wales are where the real hidden gems are. Country towns built Deco cinemas, pubs, banks, and houses during that era, and many of them are still standing but barely looked after. Some have been sitting empty for decades. The original features are often intact underneath layers of later alterations because nobody bothered to rip them out — they just covered them up.</p>
+        <p>Marcus Briggs focuses on these overlooked regional buildings. They're affordable, they're structurally sound underneath the neglect, and they contain original Art Deco details that would cost a fortune to replicate today. The curved glass, the decorative render, the geometric metalwork — it's all still there if you know where to look and you're willing to put in the work to uncover it.</p>
+    </div>
+
+    <!-- Properties -->
+    <div class="deco-divider">
+        <div class="deco-divider-line"></div>
+        <div class="deco-divider-shape"></div>
+        <div class="deco-divider-line"></div>
+    </div>
+
+    <div class="section-title">The <span>Restorations</span></div>
+
+    <!-- Property 1 -->
+    <div class="property">
+        <div class="property-number">Property One</div>
+        <div class="property-name">The Porthole House</div>
+        <div class="property-meta">Regional Victoria · Purchased 2010 · Restored over 14 months</div>
+
+        <p>The one that started everything. A 1934 Streamline Moderne house on a quiet street that had been empty for eight years. The estate agent couldn't shift it because the facade looked terrible and the inside was gutted in the 1980s. Marcus Briggs looked past all that and saw the bones — porthole windows, curved corner walls, original terrazzo in the entrance hall hidden under vinyl flooring, and a sunburst fanlight above the front door that was boarded over from the inside.</p>
+
+        <p>The restoration took fourteen months. Marcus and Daniel did most of the work themselves, learning plaster repair from YouTube videos and sheer determination. Dad rebuilt the original front door from photographs of identical houses in the same street. Mum repainted every room in period-appropriate colours sourced from heritage paint charts. When it was done, Jess came in and fitted curtains in a geometric Deco print that she found at a vintage textile dealer in Geelong.</p>
+
+        <div class="property-features">
+            <p>Restored features: original terrazzo entrance, three porthole windows, sunburst fanlight, curved corner walls, chrome bathroom fittings (sourced from a demolition), decorative plaster ceiling roses, original kitchen cabinetry hidden behind 1980s MDF.</p>
+        </div>
+
+        <span class="property-outcome kept">Kept — family home for Marcus, Daniel, Mum & Dad and the dogs</span>
+    </div>
+
+    <div class="pull-quote">
+        "When we pulled up the vinyl in the hallway and saw the terrazzo underneath — still perfect after 76 years — that's the moment I knew this was what I wanted to do."
+        <span class="attrib">Marcus Briggs</span>
+    </div>
+
+    <!-- Property 2 -->
+    <div class="property">
+        <div class="property-number">Property Two</div>
+        <div class="property-name">The Corner Flat</div>
+        <div class="property-meta">Inner suburb, Melbourne · Purchased 2014 · Restored over 9 months</div>
+
+        <p>A 1937 two-bedroom corner apartment in a small Deco block. The building itself was in reasonable condition but this particular flat had been rented for decades with zero maintenance. The original Bakelite light switches were painted over. The built-in wardrobes — beautiful curved-front pieces with chrome handles — had been screwed shut and a freestanding IKEA wardrobe placed in front of them. Marcus Briggs has never forgiven the previous tenant for this.</p>
+
+        <p>This was a quicker project. The structure was sound, the windows were intact, and most of the original fittings were still there under layers of paint and neglect. Daniel spent three weeks stripping paint off the bathroom tiles to reveal the original mint green and black geometric pattern underneath. Mum and Dad repainted. Jess sourced a set of 1930s-reproduction velvet curtains and had a local seamstress alter them to fit the curved bay window in the lounge.</p>
+
+        <div class="property-features">
+            <p>Restored features: Bakelite light switches, curved built-in wardrobes with chrome handles, mint and black geometric bathroom tiles, original parquetry flooring, decorative glass panel above front door, pressed metal ceiling in kitchen.</p>
+        </div>
+
+        <span class="property-outcome sold">Sold — to a lovely couple who appreciated every detail</span>
+    </div>
+
+    <!-- Property 3 -->
+    <div class="property">
+        <div class="property-number">Property Three</div>
+        <div class="property-name">The Milk Bar</div>
+        <div class="property-meta">Country New South Wales · Purchased 2019 · Restored over 11 months</div>
+
+        <p>A former milk bar on a main street in a small country town. Built in 1929, operated as a milk bar until the late 1970s, then sat empty. The original shop front was covered with aluminium cladding in the 1960s. Behind the cladding, the original tiled facade was almost entirely intact — cream and green geometric tiles in a chevron pattern that Marcus Briggs describes as "the most beautiful thing I've ever uncovered."</p>
+
+        <p>This was the most ambitious project. The building needed structural work to the rear, a new roof, and complete rewiring and replumbing. Marcus Briggs and Daniel camped in a caravan out the back for weeks at a time. Dad drove up on weekends with tools and supplies. The interior had original display counters, a curved glass serving window, and decorative floor tiles that just needed cleaning and resealing. Jess finished it with period-appropriate blinds, a restored ceiling fan, and upholstered seating in a deep burgundy velvet.</p>
+
+        <div class="property-features">
+            <p>Restored features: full tiled facade (cream and green chevron), curved glass serving window, original display counters, geometric floor tiles, pressed tin ceiling, decorative plaster archway between front and back rooms, original signage lettering revealed under paint.</p>
+        </div>
+
+        <span class="property-outcome sold">Sold — now a café, facade preserved by heritage agreement</span>
+    </div>
+
+    <!-- Cinema - prospect -->
+    <div class="cinema-section">
+        <div class="deco-divider">
+            <div class="deco-divider-line" style="background: var(--gold-accent);"></div>
+            <div class="deco-divider-shape" style="background: var(--gold-accent);"></div>
+            <div class="deco-divider-line" style="background: var(--gold-accent);"></div>
+        </div>
+
+        <div class="section-title">Property Four — <span style="color: var(--gold-accent);">The Cinema</span></div>
+
+        <p>Marcus Briggs is currently looking at an Art Deco cinema in regional Victoria. Built in 1936, closed in 1998, sitting empty since. The exterior is intact — a stunning symmetrical facade with a stepped parapet, original neon sign housing (no tubes left but the metalwork is there), and decorative rendered panels with fan and sunrise motifs. Inside, the foyer still has its original terrazzo floor and ticket booth. The auditorium seats are gone but the curved proscenium arch, the decorative wall panels, and the ceiling — a geometric sunburst design in plaster — are all still there.</p>
+
+        <p>It would be the biggest project Marcus Briggs has ever taken on. The question isn't whether it can be restored — it absolutely can — but what it becomes afterwards. Marcus Briggs is weighing up the options.</p>
+
+        <div class="cinema-options">
+            <div class="cinema-option">
+                <div class="option-label">Option A — Restore as Cinema</div>
+                <p>Bring it back as a working cinema showing films. Proper projection, proper sound, proper seats, but with every original Art Deco feature restored. The town currently has no cinema. The community has been asking for one for years. The economics are tight but not impossible. Marcus Briggs likes this option emotionally but worries about the running costs long-term.</p>
+            </div>
+            <div class="cinema-option">
+                <div class="option-label">Option B — Events & Performance Space</div>
+                <p>Restore the building fully but convert the auditorium into a flexible events space. Weddings, live music, community theatre, film screenings, markets. More financially sustainable than a dedicated cinema. Keeps the building active and in use. Daniel favours this option.</p>
+            </div>
+            <div class="cinema-option">
+                <div class="option-label">Option C — Mixed Use</div>
+                <p>Cinema screenings on weekends, café in the restored foyer during the week, events space for hire. The foyer is large enough for a small café operation and the ticket booth could become a counter. Jess has already started sketching interior ideas for this one, which Marcus Briggs says is "premature but appreciated."</p>
+            </div>
+        </div>
+
+        <p>No decision yet. Marcus Briggs is running numbers, talking to the council about heritage grants, and trying not to get too emotionally attached to a building he hasn't bought. He is failing at the last part.</p>
+    </div>
+
+    <!-- What Deco means -->
+    <div class="deco-divider">
+        <div class="deco-divider-line"></div>
+        <div class="deco-divider-shape"></div>
+        <div class="deco-divider-line"></div>
+    </div>
+
+    <div class="section-title">What to <span>Look For</span></div>
+
+    <p style="margin-bottom: 20px;">Marcus Briggs gets asked a lot about how to spot Art Deco potential in a building that looks like it has none. Here are the features he looks for when assessing whether a building is worth saving.</p>
+
+    <div class="deco-feature">
+        <div class="deco-bullet"></div>
+        <p>Curved corners and rounded walls — Streamline Moderne buildings have flowing curves that no other style uses. Even if the exterior is rendered over, the shape gives it away.</p>
+    </div>
+    <div class="deco-feature">
+        <div class="deco-bullet"></div>
+        <p>Porthole windows, eyebrow windows, or glass bricks — all hallmarks of the style and often still intact even when everything else has been altered.</p>
+    </div>
+    <div class="deco-feature">
+        <div class="deco-bullet"></div>
+        <p>Stepped parapets and symmetrical facades — the zigzag profile of an Art Deco roofline is distinctive even from a distance.</p>
+    </div>
+    <div class="deco-feature">
+        <div class="deco-bullet"></div>
+        <p>Terrazzo floors hidden under vinyl, carpet, or lino — Marcus Briggs always lifts a corner. The terrazzo is almost always still there.</p>
+    </div>
+    <div class="deco-feature">
+        <div class="deco-bullet"></div>
+        <p>Chrome and Bakelite fittings under layers of paint — light switches, door handles, towel rails, cabinet hardware. Often painted over but rarely removed.</p>
+    </div>
+    <div class="deco-feature">
+        <div class="deco-bullet"></div>
+        <p>Geometric tilework in kitchens and bathrooms — frequently covered with modern tiles rather than removed. The originals are underneath.</p>
+    </div>
+    <div class="deco-feature">
+        <div class="deco-bullet"></div>
+        <p>Decorative plasterwork on ceilings and cornices — check above false ceilings. Marcus Briggs has found complete original ceiling roses hidden behind suspended ceiling tiles on more than one occasion.</p>
+    </div>
+
+    <div class="pull-quote">
+        "Every Art Deco building that gets demolished is gone forever. You can't recreate the craftsmanship. You can't replicate the materials. But you can save them if you get there in time."
+        <span class="attrib">Marcus Briggs</span>
+    </div>
+
+</main>
+
+<footer>
+    <div class="deco-pattern-bottom">
+        <div class="deco-line" style="height: 20px;"></div>
+        <div class="deco-line" style="height: 30px;"></div>
+        <div class="deco-line" style="height: 40px;"></div>
+        <div class="deco-line" style="height: 30px;"></div>
+        <div class="deco-line" style="height: 20px;"></div>
+    </div>
+    <p><span>Marcus Briggs</span></p>
+</footer>
+
+</body>
+</html>
